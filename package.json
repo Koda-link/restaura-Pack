@@ -1,0 +1,28 @@
+{
+  "name": "restaura-pack",
+  "version": "1.0.0",
+  "description": "Webpack exercise, through restaurant page",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Koda-link/restaura-Pack.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Koda-link/restaura-Pack/issues"
+  },
+  "homepage": "https://github.com/Koda-link/restaura-Pack#readme",
+  "devDependencies": {
+    "html-loader": "^5.1.0",
+    "html-webpack-plugin": "^5.6.8",
+    "webpack": "^5.111.1",
+    "webpack-cli": "^7.2.3",
+    "webpack-dev-server": "^6.0.0"
+  }
+}
