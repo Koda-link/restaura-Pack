@@ -8,12 +8,9 @@ function load(){
     title.textContent = 'Mange du Fromage';
     let greet = document.createElement('p');
     greet.textContent ='Bongiorno al forno¡¡';
-    // let img = document.createElement('img');
-    // img.src = '';
 
     content.appendChild(title);
     content.appendChild(greet);
-    // content.appendChild(img);
 
     function home(){
         content.textContent = '';
@@ -28,7 +25,8 @@ function load(){
         intro.textContent += '\r\nper due fiammette che i vedemmo porre\r\ne un´altra da lungi render cenno\r\ntanto ch´a pena il potea l´occhio torre.';
         content.appendChild(welcome);
         content.appendChild(intro);
-    };let fooimg = [];
+    };
+    let fooimg = [];
     function menu(){
         content.textContent = '';
         content.className = '';
@@ -71,9 +69,8 @@ function load(){
             fooplate[i].appendChild(foonames[i]); 
             fooplate[i].appendChild(foodesc[i]); 
         };
-
-
     };
+
     function about(){
         content.textContent = '';
         content.className = '';
