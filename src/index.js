@@ -1,4 +1,5 @@
 import { load } from './content.js';
+import "./style.css";
 
 window.alert('Oh no');
 console.log('Oh no, no no no');

@@ -1,2 +1,10 @@
 # restaura-Pack
 Webpack exercise, through restaurant page
+
+Attributions:
+Foto de <a href="https://unsplash.com/es/@alpancell?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Alp Ancel</a> en <a href="https://unsplash.com/es/fotos/una-pasarela-de-ladrillo-con-un-arco-de-ladrillo-o2onDn6jSF8?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+Foto de <a href="https://unsplash.com/es/@aigars?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Aigars Peda</a> en <a href="https://unsplash.com/es/fotos/sandwich-de-pan-horneado-a_iKAg00LN4?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+Foto de <a href="https://unsplash.com/es/@cant89?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Davide Cantelli</a> en <a href="https://unsplash.com/es/fotos/colas-de-langosta-a-la-parrilla-con-ensalada-jpkfc5_d-DI?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+Foto de <a href="https://unsplash.com/es/@emanuelekstrom?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Emanuel Ekström</a> en <a href="https://unsplash.com/es/fotos/plato-de-pasta-sobre-cuenco-de-ceramica-blanca-KJOUnsGXq58?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+Foto de <a href="https://unsplash.com/es/@jckbck?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Jakub Dziubak</a> en <a href="https://unsplash.com/es/fotos/bebida-marron-con-aceitunas-y-hierbas-en-vidrio-de-roca-en-fotografia-macro-gj7BLlSzIFs?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+Foto de <a href="https://unsplash.com/es/@bibipace?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Bibi Pace</a> en <a href="https://unsplash.com/es/fotos/conjunto-de-bistro-de-madera-blanca-Q9ZzZJXbkog?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
